@@ -12,5 +12,6 @@ One person designs, builds and answers: the founder, Abdelrahman Shalaby. Every 
 ## Open source
 
 - **[can-ai-read-your-website](https://github.com/fairhewn/can-ai-read-your-website)**: see a home page the way ChatGPT, Claude and Perplexity do (no JavaScript). Eleven checks, one command: `npx github:fairhewn/can-ai-read-your-website yourfirm.ae`. The same check runs free in a browser at [fairhewn.com/tools/can-chatgpt-read-your-website](https://fairhewn.com/tools/can-chatgpt-read-your-website/), and it measured 2,612 UAE interior firm websites for [this study](https://fairhewn.com/research/uae-interior-websites-2026/).
+- **[uae-interior-websites-2026](https://github.com/fairhewn/uae-interior-websites-2026)**: open data (CC BY 4.0) from the study of 5,499 interior design and fit-out firms on Google Maps in the UAE and 3,169 of their websites, read in November 2026: only 8 of the 2,612 working sites passed all eleven checks. The write-up: [fairhewn.com/research/uae-interior-websites-2026](https://fairhewn.com/research/uae-interior-websites-2026/).
 
 Client work lives in each client's own private repository; nothing here is client code.
